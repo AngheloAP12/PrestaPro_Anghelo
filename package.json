@@ -1,0 +1,21 @@
+{
+  "name": "prestapro",
+  "version": "1.0.0",
+  "description": "Sistema profesional de gestión de préstamos y pagos con control de mora y cuadre de caja",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "loans",
+    "payments",
+    "finance",
+    "prestamos"
+  ],
+  "author": "PrestaPro",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
